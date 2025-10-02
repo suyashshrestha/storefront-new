@@ -2,13 +2,19 @@
   "framework": "nextjs",
   "buildCommand": "npm run build",
   "devCommand": "npm run dev",
-  "installCommand": "npm install",
+  "installCommand": "npm ci",
   "functions": {
     "app/**/*.{js,ts}": {
       "runtime": "nodejs18.x"
     },
     "pages/api/**/*.{js,ts}": {
       "runtime": "nodejs18.x"
+    }
+  },
+  "build": {
+    "env": {
+      "NODE_ENV": "production",
+      "SKIP_ENV_VALIDATION": "true"
     }
   },
   "regions": ["iad1"],
