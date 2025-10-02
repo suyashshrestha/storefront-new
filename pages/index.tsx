@@ -27,6 +27,7 @@ const HomePage: React.FC<HomeProps> = ({ featuredProducts, categories }) => {
     },
     {
       name: 'Secure Payment',
+import LoginForm from '../components/Auth/LoginForm';
       description: '100% secure payment processing',
       icon: ShieldCheckIcon,
     },
@@ -296,6 +297,9 @@ export const getStaticProps: GetStaticProps = async () => {
       id: '1',
       name: 'Electronics',
       slug: 'electronics',
+  &lt;div className="max-w-md mx-auto mt-8">
+    &lt;LoginForm />
+  &lt;/div>
       image: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?w=300',
       productCount: 150,
     },
